@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta · CompuMarket — BRIO PARTNER &amp; GOSTTY</title>
+<meta name="description" content="De Cúcuta al país, en 90 días. Un sistema completo para llevar CompuMarket de tienda regional a e-commerce nacional.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta para CompuMarket — Tu salto a nacional">
+<meta property="og:description" content="Tienda, canales, agentes y anuncios trabajando como uno. Preparado por BRIO PARTNER &amp; GOSTTY.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230D0F0E'/%3E%3Cpath d='M6 22 L16 8 L26 22 M9 22 L16 13 L23 22' stroke='%23A0D63E' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lime:#A0D63E;
+  --lime-bright:#B5E853;
+  --lime-deep:#7AB02C;
+  --ink:#0D0F0E;
+  --ink-2:#16191A;
+  --ink-3:#22262A;
+  --bg:#FFFFFF;
+  --bg-alt:#F2F4EE;
+  --paper:#F8F9F4;
+  --muted:#5E6A60;
+  --muted-d:#8C958E;
+  --line:#E3E6DE;
+  --line-d:#2E332E;
+  --maxw:1160px;
+  --display:'Bricolage Grotesque',serif;
+  --body:'Manrope',sans-serif;
+  --mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);background:var(--bg);color:var(--ink);
+  font-size:17px;line-height:1.65;font-weight:400;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  font-feature-settings:'ss01','cv11';
+}
+a{color:inherit;text-decoration:none}
+.mono{font-family:var(--mono)}
+
+/* progress + header */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--lime);z-index:120;transition:width .1s linear;box-shadow:0 0 12px var(--lime)}
+.header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(13,15,14,.78);backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease,background .3s ease;
+}
+.header.scrolled{border-bottom-color:var(--line-d);background:rgba(13,15,14,.92)}
+.header-in{
+  max-width:var(--maxw);margin:0 auto;padding:14px 32px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+/* CompuMarket logo recreated */
+.cm-logo{display:inline-flex;align-items:center;gap:11px;line-height:1}
+.cm-mark{
+  width:34px;height:34px;display:flex;align-items:center;justify-content:center;flex:none;
+}
+.cm-mark svg{width:100%;height:100%}
+.cm-textwrap{display:flex;flex-direction:column;gap:1px;line-height:1}
+.cm-name{
+  font-family:var(--display);font-weight:800;font-size:17px;
+  color:#fff;letter-spacing:.025em;line-height:1;
+}
+.cm-tag{
+  font-family:var(--mono);font-size:8.5px;font-weight:500;letter-spacing:.18em;
+  color:var(--lime);line-height:1;
+}
+.header-right{display:flex;align-items:center;gap:18px}
+.cobrand{
+  font-family:var(--mono);font-size:10.5px;font-weight:500;
+  letter-spacing:.13em;color:var(--muted-d);text-transform:uppercase;
+  padding-left:18px;border-left:1px solid var(--line-d);
+}
+.cobrand b{color:#fff;font-weight:600}
+.btn-wa{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--lime);color:var(--ink);font-weight:700;font-size:13.5px;
+  padding:10px 18px;border-radius:40px;white-space:nowrap;
+  font-family:var(--body);
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn-wa:hover{transform:translateY(-2px);background:var(--lime-bright);box-shadow:0 8px 22px -8px rgba(160,214,62,.55)}
+.btn-wa svg{width:15px;height:15px;fill:var(--ink)}
+
+/* layout */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+section{position:relative}
+.sec-pad{padding:clamp(80px,13vh,160px) 0}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:34px;flex-wrap:wrap}
+.sec-idx{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--lime-deep);letter-spacing:.05em}
+.sec-kicker{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+h2.sec-title{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(2.05rem,4.8vw,3.6rem);line-height:1.04;letter-spacing:-.024em;
+  max-width:20ch;margin-bottom:10px;
+}
+.lead{font-size:clamp(1.06rem,1.7vw,1.25rem);color:#3A3F39;max-width:62ch;margin-bottom:14px;font-weight:400}
+p.body{color:#3A3F39;max-width:62ch;margin-bottom:14px}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in-view{opacity:1;transform:none}
+
+/* ====== HERO ====== */
+.hero{
+  background:var(--ink);color:#fff;position:relative;overflow:hidden;
+  padding:clamp(150px,22vh,230px) 0 clamp(80px,12vh,130px);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(1000px 560px at 82% 12%,rgba(160,214,62,.18),transparent 62%),
+    radial-gradient(720px 460px at 6% 92%,rgba(160,214,62,.07),transparent 65%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.32;
+  background-image:
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size:54px 54px;
+  mask-image:radial-gradient(ellipse at 60% 40%,#000 30%,transparent 80%);
+  -webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 30%,transparent 80%);
+}
+.hero-in{position:relative;z-index:2}
+.hero-kicker{
+  font-family:var(--mono);font-size:12px;font-weight:500;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--lime-bright);
+  display:inline-flex;align-items:center;gap:10px;margin-bottom:30px;
+  border:1px solid rgba(160,214,62,.4);padding:7px 14px;border-radius:30px;
+}
+.hero-kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime);animation:blink 2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{
+  font-family:var(--display);font-weight:800;
+  font-size:clamp(2.9rem,8.3vw,6.4rem);line-height:.98;letter-spacing:-.034em;
+  margin-bottom:30px;
+}
+.hero h1 .lime{color:var(--lime-bright);position:relative;display:inline-block}
+.hero h1 .lime::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.14em;
+  background:var(--lime);opacity:.32;border-radius:2px;
+}
+.hero-sub{
+  font-size:clamp(1.1rem,1.9vw,1.35rem);color:#C7CEC4;max-width:54ch;
+  line-height:1.55;margin-bottom:50px;font-weight:400;
+}
+/* system-check moment */
+.sys-check{
+  display:inline-flex;flex-direction:column;gap:10px;
+  font-family:var(--mono);font-size:13px;color:var(--muted-d);
+  padding:18px 22px;border:1px solid var(--line-d);border-radius:12px;
+  background:rgba(255,255,255,.018);margin-bottom:50px;backdrop-filter:blur(6px);
+}
+.sys-check span.line{display:flex;gap:12px;align-items:center}
+.sys-check .mark{
+  width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;flex:none;
+  font-weight:700;font-size:11px;border-radius:4px;
+}
+.sys-check .ok .mark{background:rgba(160,214,62,.16);color:var(--lime-bright);border:1px solid rgba(160,214,62,.4)}
+.sys-check .ok span.txt{color:#E6EBE0}
+.sys-check .pending .mark{background:transparent;color:var(--muted-d);border:1px solid var(--line-d)}
+.sys-check .pending span.txt{color:var(--muted-d)}
+.sys-check .pending .arrow{color:var(--lime-bright);font-weight:600;margin-left:4px}
+
+.hero-meta{
+  display:flex;gap:0;flex-wrap:wrap;border-top:1px solid var(--line-d);
+  max-width:780px;
+}
+.hero-meta div{
+  padding:22px 32px 22px 0;margin-right:32px;border-right:1px solid var(--line-d);
+}
+.hero-meta div:last-child{border-right:none;margin-right:0}
+.meta-l{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--muted-d);text-transform:uppercase;display:block;margin-bottom:6px}
+.meta-v{font-size:14.5px;font-weight:600;color:#fff;line-height:1.4}
+.hero-by{
+  margin-top:42px;font-family:var(--mono);font-size:12px;
+  letter-spacing:.13em;color:var(--muted-d);text-transform:uppercase;
+}
+.hero-by b{color:var(--lime-bright);font-weight:600}
+
+/* hero load anim */
+.js .hero-anim{opacity:0;transform:translateY(22px)}
+.js body.loaded .hero-anim{opacity:1;transform:none;transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1)}
+.js body.loaded .hero-anim:nth-child(1){transition-delay:.05s}
+.js body.loaded .hero-anim:nth-child(2){transition-delay:.16s}
+.js body.loaded .hero-anim:nth-child(3){transition-delay:.27s}
+.js body.loaded .hero-anim:nth-child(4){transition-delay:.38s}
+.js body.loaded .hero-anim:nth-child(5){transition-delay:.49s}
+.js body.loaded .hero-anim:nth-child(6){transition-delay:.6s}
+
+/* lime stripe */
+.lime-stripe{height:5px;background:var(--lime);position:relative;overflow:hidden}
+.lime-stripe::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(-45deg,transparent 0 18px,rgba(0,0,0,.12) 18px 22px);
+}
+
+/* item lists */
+.list-label{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:32px 0 22px}
+.items{display:flex;flex-direction:column;gap:2px}
+.item{
+  display:flex;gap:18px;padding:18px;border-radius:10px;
+  transition:background .2s ease,transform .2s ease;
+}
+.item:hover{background:var(--paper);transform:translateX(4px)}
+.tick{
+  flex:none;width:26px;height:26px;border-radius:7px;background:var(--lime);
+  display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.tick svg{width:14px;height:14px;stroke:var(--ink);stroke-width:3.4;fill:none}
+.item p{color:#3A3F39;font-size:1.02rem;line-height:1.62}
+.item p b{color:var(--ink);font-weight:700}
+.dotmark{flex:none;width:9px;height:9px;border-radius:2px;background:var(--lime-deep);margin-top:10px}
+
+/* pull quote */
+.pull{
+  margin:38px 0 4px;padding:26px 30px;background:var(--paper);
+  border-left:4px solid var(--lime);border-radius:0 12px 12px 0;
+}
+.pull p{font-family:var(--display);font-weight:700;font-size:clamp(1.18rem,2vw,1.55rem);line-height:1.3;letter-spacing:-.014em;color:var(--ink)}
+
+/* ====== 5 FRENTES grid ====== */
+.frentes{
+  display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:14px;
+}
+.frente{
+  background:var(--paper);border:1px solid var(--line);border-radius:18px;
+  padding:30px 30px 32px;position:relative;overflow:hidden;
+  transition:transform .25s ease,border-color .25s ease,background .25s ease;
+}
+.frente:hover{transform:translateY(-4px);border-color:var(--lime);background:#fff;box-shadow:0 18px 40px -22px rgba(13,15,14,.18)}
+.frente:nth-child(1){grid-column:span 3}
+.frente:nth-child(2){grid-column:span 3}
+.frente:nth-child(3){grid-column:span 2}
+.frente:nth-child(4){grid-column:span 2}
+.frente:nth-child(5){grid-column:span 2}
+.f-idx{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--lime-deep);letter-spacing:.05em;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.f-idx::after{content:"";height:1px;flex:1;background:var(--line)}
+.f-title{font-family:var(--display);font-weight:700;font-size:1.42rem;line-height:1.15;letter-spacing:-.018em;margin-bottom:12px;color:var(--ink)}
+.f-desc{font-size:.97rem;color:#3A3F39;line-height:1.6}
+.f-desc b{color:var(--ink);font-weight:700}
+
+/* ====== inversion (dark) ====== */
+.invest{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.invest::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(750px 440px at 86% 14%,rgba(160,214,62,.13),transparent 60%);
+}
+.invest::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.25;
+  background-image:
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size:54px 54px;
+  mask-image:radial-gradient(ellipse at 70% 50%,#000 25%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse at 70% 50%,#000 25%,transparent 75%);
+}
+.invest .sec-kicker{color:var(--muted-d)}
+.invest h2.sec-title{color:#fff}
+.invest .lead{color:#C7CEC4}
+.invest-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px;position:relative;z-index:2}
+.invest-card{
+  background:var(--ink-2);border:1px solid var(--line-d);border-radius:18px;
+  padding:34px 32px 36px;position:relative;overflow:hidden;
+  transition:transform .25s ease,border-color .25s ease;
+}
+.invest-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--lime)}
+.invest-card:hover{transform:translateY(-6px);border-color:var(--lime)}
+.ic-label{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lime-bright);margin-bottom:16px}
+.ic-amount{font-family:var(--display);font-weight:800;font-size:clamp(2.5rem,5.2vw,3.8rem);line-height:1;letter-spacing:-.03em;color:#fff;display:flex;align-items:baseline;gap:11px;margin-bottom:18px}
+.ic-amount .cur{font-family:var(--mono);font-size:.32em;font-weight:500;letter-spacing:.08em;color:var(--muted-d)}
+.ic-subtitle{font-family:var(--display);font-weight:700;font-size:clamp(1.18rem,1.8vw,1.42rem);line-height:1.25;letter-spacing:-.014em;color:#fff;margin-bottom:14px}
+.ic-title{font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,2.4vw,1.9rem);line-height:1.1;letter-spacing:-.02em;color:#fff;margin-bottom:14px}
+.ic-desc{color:#B7BEB3;font-size:1rem;line-height:1.62}
+.ic-desc b{color:#fff}
+.invest-notes{margin-top:32px;display:flex;flex-direction:column;gap:11px;position:relative;z-index:2}
+.invest-notes p{font-family:var(--mono);font-size:13px;color:var(--muted-d);line-height:1.65;display:flex;gap:11px}
+.invest-notes p::before{content:"—";color:var(--lime-bright);flex:none}
+.invest-notes p b{color:#E6EBE0;font-weight:600}
+
+/* ====== timeline ====== */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:36px 0 8px}
+.tstep{
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  padding:24px 22px 24px;position:relative;
+  transition:background .25s ease,border-color .25s ease,transform .25s ease;
+}
+.tstep:hover{background:#fff;border-color:var(--lime);transform:translateY(-4px)}
+.tnum{
+  font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--lime-deep);margin-bottom:14px;
+}
+.tstep-title{font-family:var(--display);font-weight:700;font-size:1.14rem;letter-spacing:-.012em;line-height:1.2;margin-bottom:9px;color:var(--ink)}
+.tstep p{font-size:.94rem;color:#3A3F39;line-height:1.55}
+
+/* ====== closing ====== */
+.closing{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.closing::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(820px 520px at 22% 88%,rgba(160,214,62,.16),transparent 60%);
+}
+.closing .sec-kicker{color:var(--muted-d)}
+.closing h2.sec-title{color:#fff}
+.closing .body{color:#C7CEC4}
+.closing .body{position:relative;z-index:2}
+.bigquote{
+  position:relative;z-index:2;
+  margin:42px 0;font-family:var(--display);font-weight:800;
+  font-size:clamp(1.6rem,3.5vw,2.7rem);line-height:1.18;letter-spacing:-.024em;
+  max-width:22ch;color:#fff;
+}
+.bigquote .lime{color:var(--lime-bright)}
+.next-label{position:relative;z-index:2;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--lime-bright);margin-bottom:14px}
+.closing .next-body{color:#C7CEC4;max-width:58ch;margin-bottom:34px;position:relative;z-index:2}
+.cta-row{display:flex;gap:18px;flex-wrap:wrap;align-items:center;position:relative;z-index:2}
+.btn-cta{
+  display:inline-flex;align-items:center;gap:11px;background:var(--lime);color:var(--ink);
+  font-weight:800;font-size:1.05rem;padding:18px 30px;border-radius:48px;
+  font-family:var(--body);
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn-cta:hover{transform:translateY(-3px);background:var(--lime-bright);box-shadow:0 14px 30px -10px rgba(160,214,62,.55)}
+.btn-cta svg{width:21px;height:21px;fill:var(--ink)}
+.cta-mail{font-family:var(--mono);font-size:13px;color:var(--muted-d);letter-spacing:.04em}
+.cta-mail a{color:#fff;border-bottom:1px solid var(--line-d);transition:border-color .2s}
+.cta-mail a:hover{border-color:var(--lime)}
+
+/* ====== footer ====== */
+.footer{background:#080A09;color:#fff;padding:60px 0 40px}
+.footer-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+.brio-lock{font-family:var(--display);font-weight:800;font-size:1.55rem;letter-spacing:-.02em}
+.brio-lock .amp{color:var(--lime-bright)}
+.brio-sub{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-d);margin-top:10px}
+.footer-contact{display:flex;flex-direction:column;gap:9px;font-size:14px;font-family:var(--body)}
+.footer-contact .fc-l{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-d)}
+.footer-contact a,.footer-contact span.v{color:#fff;font-weight:600}
+.footer-contact a:hover{color:var(--lime-bright)}
+.footer-bottom{
+  margin-top:46px;padding-top:24px;border-top:1px solid var(--line-d);
+  display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--muted-d);text-transform:uppercase;
+}
+
+/* floating wa */
+.float-wa{
+  position:fixed;right:24px;bottom:24px;z-index:110;
+  width:60px;height:60px;border-radius:50%;background:var(--lime);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 14px 36px -8px rgba(160,214,62,.55);
+  transition:transform .2s ease;
+}
+.float-wa:hover{transform:scale(1.08)}
+.float-wa svg{width:30px;height:30px;fill:var(--ink)}
+.float-wa::after{
+  content:"";position:absolute;inset:0;border-radius:50%;
+  border:2px solid var(--lime);animation:pulse 2.6s infinite;
+}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.55);opacity:0}100%{opacity:0}}
+
+/* responsive */
+@media(max-width:900px){
+  body{font-size:16px}
+  .wrap,.header-in{padding-left:22px;padding-right:22px}
+  .cobrand{display:none}
+  .frentes{grid-template-columns:1fr}
+  .frente:nth-child(n){grid-column:span 1}
+  .invest-cards{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr 1fr}
+  .hero-meta div{border-right:none;border-bottom:1px solid var(--line-d);margin-right:0;padding:16px 0;width:100%}
+  .hero-meta div:last-child{border-bottom:none}
+  .sys-check{width:100%}
+}
+@media(max-width:560px){
+  .header-in{padding-top:12px;padding-bottom:12px}
+  .btn-wa span{display:none}
+  .btn-wa{padding:10px 12px}
+  .timeline{grid-template-columns:1fr}
+  .cm-name{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .reveal,.js .hero-anim{opacity:1!important;transform:none!important}
+  .hero-kicker::before{animation:none}
+}
+
+/* print */
+@media print{
+  .header,.float-wa,.progress,.hero::after,.hero::before,.invest::after,.invest::before,.closing::before,.lime-stripe{display:none!important}
+  body{font-size:11pt}
+  .hero,.invest,.closing,.footer{background:#fff!important;color:#000!important}
+  .hero h1,.invest h2.sec-title,.closing h2.sec-title,.bigquote,.ic-title,.brio-lock,.hero-meta .meta-v,.cm-name{color:#000!important}
+  .hero-sub,.ic-desc,.closing .body,.closing .next-body,.footer-contact a,.invest .lead{color:#222!important}
+  .invest-card,.tstep,.frente,.sys-check{border:1px solid #ccc!important;background:#fff!important}
+  .hero-kicker,.ic-label,.next-label,.hero h1 .lime,.bigquote .lime,.f-idx,.tnum,.sec-idx{color:var(--lime-deep)!important}
+  .js .reveal,.js .hero-anim{opacity:1!important;transform:none!important}
+  section,.invest-card,.frente,.tstep,.item,.pull,.sys-check{break-inside:avoid;page-break-inside:avoid}
+  .hero{padding:32px 0}
+  .sec-pad{padding:36px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-in">
+    <div class="cm-logo" aria-label="CompuMarket">
+      <div class="cm-mark">
+        <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 26 L18 8 L30 26" stroke="#A0D63E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+          <path d="M11 26 L18 15 L25 26" stroke="#A0D63E" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="cm-textwrap">
+        <div class="cm-name">COMPU MARKET</div>
+        <div class="cm-tag">SERVICIO TÉCNICO ESPECIALIZADO</div>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="cobrand">Propuesta · por <b>BRIO PARTNER &amp; GOSTTY</b></div>
+      <a class="btn-wa" href="https://wa.me/573016541481?text=Hola%20BRIO%20PARTNER%2C%20vimos%20la%20propuesta%20de%20CompuMarket%20y%20queremos%20conversar." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-kicker hero-anim">Propuesta comercial · 2026</div>
+    <h1 class="hero-anim">El salto a <span class="lime">nacional</span>,<br>construido contigo.</h1>
+    <p class="hero-sub hero-anim">Un sistema completo para que CompuMarket dé el paso de tienda regional a e-commerce nacional. Tienda, canales, agentes y anuncios trabajando como uno — montado, operando y atendido por nosotros.</p>
+    <div class="sys-check hero-anim" aria-label="Estado del sistema">
+      <span class="line ok"><span class="mark">✓</span><span class="txt">Marca regional consolidada · 3 locales · 2.000+ comunidad</span></span>
+      <span class="line ok"><span class="mark">✓</span><span class="txt">Cuenta verificada · canales activos</span></span>
+      <span class="line pending"><span class="mark">○</span><span class="txt">Sistema nacional<span class="arrow"> · construyamos</span></span></span>
+    </div>
+    <div class="hero-meta hero-anim">
+      <div><span class="meta-l">Para</span><span class="meta-v">CompuMarket · CC Gran Bulevar<br>Locales 106 / 132 / 137</span></div>
+      <div><span class="meta-l">Fecha</span><span class="meta-v">19 de mayo de 2026</span></div>
+      <div><span class="meta-l">Validez</span><span class="meta-v">15 días</span></div>
+    </div>
+    <div class="hero-by hero-anim">Preparado por <b>BRIO PARTNER &amp; GOSTTY</b></div>
+  </div>
+</section>
+<div class="lime-stripe"></div>
+
+<!-- 01 EL RETO -->
+<section class="sec-pad" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-idx">01</span>
+      <span class="sec-kicker">El reto</span>
+    </div>
+    <h2 class="sec-title reveal">Tienen marca. Falta el sistema.</h2>
+    <p class="lead reveal">CompuMarket ya hizo lo difícil: marca consolidada en Cúcuta, tres locales en el Gran Bulevar, cuenta verificada en Instagram, comunidad activa, y un Shopify recién abierto. Esa es la base.</p>
+    <p class="body reveal">El salto a vender en todo el país, sin embargo, no se resuelve "subiendo productos al Shopify". Lo que sostiene una operación nacional es un sistema: tienda lista para impresionar, canales preparados para volumen, infraestructura publicitaria afinada y agentes que no dejen escapar leads. Si una pieza está floja, le come margen a las demás.</p>
+    <div class="list-label reveal">Hoy, sin ese sistema</div>
+    <div class="items">
+      <div class="item reveal"><div class="dotmark"></div><p>El Shopify nuevo se ve como Shopify nuevo. La marca regional no se traduce a la tienda online.</p></div>
+      <div class="item reveal"><div class="dotmark"></div><p>Los anuncios pueden traer tráfico, pero sin tienda profesional y agentes detrás, el dinero de pauta se enfría rápido.</p></div>
+      <div class="item reveal"><div class="dotmark"></div><p>Los leads que entran por Instagram, Facebook y WhatsApp se atienden a mano, sin trazabilidad ni seguimiento.</p></div>
+      <div class="item reveal"><div class="dotmark"></div><p>El catálogo amplio (computadoras, impresoras, accesorios) necesita un agente que conozca producto y resuelva sin errores.</p></div>
+    </div>
+    <div class="pull reveal"><p>El salto a nacional se vende como sistema, no como servicios sueltos. Esa es la diferencia entre crecer y simplemente probar.</p></div>
+  </div>
+</section>
+
+<!-- 02 LA JUGADA -->
+<section class="sec-pad" style="background:var(--bg-alt)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-idx">02</span>
+      <span class="sec-kicker">La jugada</span>
+    </div>
+    <h2 class="sec-title reveal">Cinco frentes coordinados,<br>trabajando como uno.</h2>
+    <p class="lead reveal">No es una lista de servicios. Es un sistema. Cada frente está diseñado para potenciar al siguiente — la tienda alimenta al agente, el agente alimenta los anuncios, los anuncios alimentan la tienda. Todo medido, todo coordinado.</p>
+    <div class="frentes" style="margin-top:34px">
+      <div class="frente reveal">
+        <div class="f-idx">01 / Tienda</div>
+        <div class="f-title">Shopify con cara de marca.</div>
+        <p class="f-desc">Tienda customizada, no plantilla genérica. Branding coherente con CompuMarket, jerarquía de catálogo bien armada, páginas de marca, políticas claras de envío, devolución y garantía. <b>Cuando un cliente llega desde un anuncio, siente que está en una marca seria.</b></p>
+      </div>
+      <div class="frente reveal">
+        <div class="f-idx">02 / Conversión</div>
+        <div class="f-title">Landings para los anuncios.</div>
+        <p class="f-desc">Páginas de aterrizaje construidas dentro del mismo Shopify — mismo dominio, mismo carrito, mismo tracking. Para promociones, categorías destacadas y campañas estacionales. <b>Cada anuncio aterriza en una página diseñada para vender, no en una vitrina.</b></p>
+      </div>
+      <div class="frente reveal">
+        <div class="f-idx">03 / Agentes</div>
+        <div class="f-title">Atención IA 24/7.</div>
+        <p class="f-desc">Asesor digital atendiendo WhatsApp, Instagram y Facebook todos los días. Captura cada lead con su origen, hace seguimiento, atiende soporte, garantías y devoluciones. Cuando hace falta, escala a tu equipo humano sin perder el hilo.</p>
+      </div>
+      <div class="frente reveal">
+        <div class="f-idx">04 / Infraestructura</div>
+        <div class="f-title">Plataformas listas para pautar.</div>
+        <p class="f-desc">Business Manager Meta verificado, dominio verificado, Pixel + Conversions API, catálogo sincronizado para dynamic ads e Instagram Shopping. Lo mismo en TikTok Business. <b>La base técnica para que cada peso en pauta se mida y rinda.</b></p>
+      </div>
+      <div class="frente reveal">
+        <div class="f-idx">05 / Pauta</div>
+        <div class="f-title">3 meses de anuncios gestionados.</div>
+        <p class="f-desc">Estrategia full-funnel, ángulos creativos con nuestra metodología propia, dirección de guiones de video, producción de imágenes y carruseles, configuración, optimización semanal y reporte mensual. En Meta y TikTok.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVERSION -->
+<section class="sec-pad invest">
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="sec-head reveal">
+      <span class="sec-idx">$</span>
+      <span class="sec-kicker">La inversión</span>
+    </div>
+    <h2 class="sec-title reveal">Inversión clara, en dos componentes.</h2>
+    <p class="lead reveal">Un pago único que construye todo el sistema. Una mensualidad que lo opera y atiende los anuncios. Sin sorpresas, sin costos ocultos.</p>
+    <div class="invest-cards">
+      <div class="invest-card reveal">
+        <div class="ic-label">Setup · pago único</div>
+        <div class="ic-amount">$2.930.000<span class="cur">COP</span></div>
+        <div class="ic-subtitle">Construir y lanzar el sistema completo.</div>
+        <p class="ic-desc">Customización del Shopify, landings de conversión, agente con IA conectado a tus canales, integración con tu tienda, configuración de Meta Business Manager y TikTok Business, primera estrategia y batch creativo. <b>Se paga 50% al iniciar, 50% al lanzar.</b></p>
+      </div>
+      <div class="invest-card reveal">
+        <div class="ic-label">Operación + Pauta · mensual · 3 meses renovable</div>
+        <div class="ic-amount">$780.000<span class="cur">COP / mes</span></div>
+        <div class="ic-subtitle">Sistema operando y anuncios trabajando.</div>
+        <p class="ic-desc">Operación del agente, monitoreo y mejora continua, soporte, mantenimiento del Shopify, y gestión completa de los anuncios en Meta y TikTok — estrategia, ángulos, creatividades, optimización semanal y reporte mensual. <b>Inicia el mes siguiente al lanzamiento. Renovable y ampliable al cumplir los 3 meses.</b></p>
+      </div>
+    </div>
+    <div class="invest-notes reveal">
+      <p>Valores en pesos colombianos (COP). La mensualidad cubre operación, soporte y gestión publicitaria, todo incluido para el volumen de operación estimado.</p>
+      <p><b>El presupuesto publicitario</b> (lo que se paga a Meta y TikTok como inversión en anuncios) se factura directamente desde las cuentas del cliente y no está incluido en la mensualidad. Lo definimos juntos según objetivos.</p>
+      <p>El sistema crece contigo: más canales, más volumen, más sucursales se suman cuando los necesites.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 CRONOGRAMA -->
+<section class="sec-pad" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-idx">03</span>
+      <span class="sec-kicker">Cómo y cuándo</span>
+    </div>
+    <h2 class="sec-title reveal">Tres semanas para lanzar.<br>Tres meses corriendo.</h2>
+    <p class="lead reveal">El setup es intensivo y ordenado: en tres semanas tienen el sistema en el aire. A partir de ahí, tres meses con todo operando y los anuncios trabajando en Meta y TikTok.</p>
+    <div class="timeline">
+      <div class="tstep reveal"><div class="tnum">Semana 1</div><div class="tstep-title">Onboarding e infraestructura</div><p>Recibimos accesos, inventario y marca. Configuramos Business Manager, TikTok Business, dominios y pixels.</p></div>
+      <div class="tstep reveal"><div class="tnum">Semana 2</div><div class="tstep-title">Construcción</div><p>Customizamos Shopify, montamos landings, construimos el agente con IA, conectamos canales y catálogo.</p></div>
+      <div class="tstep reveal"><div class="tnum">Semana 3</div><div class="tstep-title">Pruebas y lanzamiento</div><p>Calibración del agente, QA del sistema, capacitación al equipo y salida en vivo.</p></div>
+      <div class="tstep reveal"><div class="tnum">Mes 1–3</div><div class="tstep-title">Operación + Pauta</div><p>Sistema operando 24/7, anuncios corriendo en Meta y TikTok, optimización semanal y reporte mensual.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LO QUE NECESITAMOS -->
+<section class="sec-pad" style="background:var(--bg-alt)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-idx">04</span>
+      <span class="sec-kicker">Para arrancar</span>
+    </div>
+    <h2 class="sec-title reveal">Lo que necesitamos de CompuMarket.</h2>
+    <p class="lead reveal">Al aprobar la propuesta, iniciamos de inmediato. Para que el sistema salga impecable en tres semanas, necesitamos esto de tu lado:</p>
+    <div class="items">
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Onboarding completo de la marca.</b> Logos, paleta, fotos de los locales, fotos del equipo, tono de comunicación, políticas de envío, devolución y garantía, y condiciones comerciales.</p></div>
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Inventario completo, en formato editable.</b> Referencias, precios, stock por sucursal y fotos de fabricante. Lo solicitamos al momento de aprobar.</p></div>
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Accesos administrativos.</b> Shopify, Instagram, Facebook, TikTok, dominio y correo corporativo. Todo permanece a tu nombre — solo necesitamos permisos para configurar.</p></div>
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>De 2 a 4 sesiones de discovery</b> con quien dirige el negocio, para definir estrategia, prioridades y voz de marca.</p></div>
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Disponibilidad del equipo humano de CompuMarket</b> para tomar las conversaciones que el agente escale (ventas especiales, casos sensibles, atención personalizada).</p></div>
+    </div>
+    <div class="pull reveal"><p>Entre más completo y a tiempo llegue esto, más limpio sale el sistema en vivo.</p></div>
+  </div>
+</section>
+
+<!-- 05 GARANTIAS -->
+<section class="sec-pad" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-idx">05</span>
+      <span class="sec-kicker">Garantías</span>
+    </div>
+    <h2 class="sec-title reveal">Lo que te garantizamos.</h2>
+    <div class="items" style="margin-top:24px">
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Todo es tuyo.</b> Tienda, catálogo, dominio, cuentas publicitarias, número de WhatsApp y base de datos. Todo queda a nombre de CompuMarket.</p></div>
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Conexión 100% oficial.</b> WhatsApp Cloud API de Meta, pixels y catálogos oficiales en Meta y TikTok. Sin atajos, sin riesgo de bloqueos.</p></div>
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Tu equipo, en control.</b> El agente filtra y atiende lo rutinario; tu equipo cierra y atiende lo importante. Nunca habla encima de un asesor humano.</p></div>
+      <div class="item reveal"><div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></div><p><b>Medición real.</b> Cada lead viene con su origen, cada peso de pauta se rastrea hasta la venta, cada decisión se toma con datos.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 LA DECISION -->
+<section class="sec-pad closing">
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="sec-head reveal">
+      <span class="sec-idx">06</span>
+      <span class="sec-kicker">La decisión</span>
+    </div>
+    <h2 class="sec-title reveal">El momento es ahora.</h2>
+    <p class="body reveal">El comercio de tecnología en Colombia está consolidando jugadores online. Quien construya su sistema primero entra con ventaja — marca posicionada, infraestructura afinada y costos de adquisición más sanos. Quien se demora, empieza a remar contra la corriente.</p>
+    <p class="bigquote reveal">Tienen la marca y la trayectoria. Solo falta la infraestructura. <span class="lime">Construyámosla juntos.</span></p>
+    <div class="next-label reveal">El siguiente paso</div>
+    <p class="next-body reveal">Con tu aprobación, en tres semanas tienen el sistema lanzado, y entramos en el bloque de operación y pauta — 3 meses con todo trabajando, con opción a renovar y ampliar. Quedamos atentos para ajustar el alcance a sus prioridades y arrancar.</p>
+    <div class="cta-row reveal">
+      <a class="btn-cta" href="https://wa.me/573016541481?text=Hola%20BRIO%20PARTNER%2C%20revisamos%20la%20propuesta%20de%20CompuMarket%20y%20queremos%20avanzar." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        Conversemos y avancemos
+      </a>
+      <span class="cta-mail">o escríbenos a <a href="mailto:briopartner@gmail.com?subject=Propuesta%20CompuMarket">briopartner@gmail.com</a></span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brio-lock">BRIO PARTNER <span class="amp">&amp;</span> GOSTTY</div>
+        <div class="brio-sub">Estrategia digital · Automatización con IA</div>
+      </div>
+      <div class="footer-contact">
+        <div><div class="fc-l">WhatsApp</div><a href="https://wa.me/573016541481" target="_blank" rel="noopener">+57 301 654 1481</a></div>
+        <div><div class="fc-l">Correo</div><a href="mailto:briopartner@gmail.com">briopartner@gmail.com</a></div>
+        <div><div class="fc-l">Dirección</div><span class="v">Frederick · Estrategia y dirección</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Propuesta confidencial · Preparada para CompuMarket</span>
+      <span>Validez 15 días · 2026</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/573016541481?text=Hola%20BRIO%20PARTNER%2C%20vimos%20la%20propuesta%20de%20CompuMarket%20y%20queremos%20conversar." target="_blank" rel="noopener" aria-label="Conversar por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<script>
+(function(){
+  var d=document,de=d.documentElement;
+  de.classList.add('js');
+  window.addEventListener('load',function(){d.body.classList.add('loaded');});
+  if(d.readyState==='complete')d.body.classList.add('loaded');
+
+  var prog=d.getElementById('progress'),hdr=d.getElementById('header');
+  function onScroll(){
+    var st=window.scrollY||de.scrollTop;
+    var h=de.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0?(st/h*100):0)+'%';
+    hdr.classList.toggle('scrolled',st>10);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var els=d.querySelectorAll('.reveal');
+  if(reduce||!('IntersectionObserver'in window)){
+    els.forEach(function(el){el.classList.add('in-view');});
+  }else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in-view');io.unobserve(e.target);}
+      });
+    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){
+      var sib=el.parentElement?[].indexOf.call(el.parentElement.children,el):0;
+      el.style.transitionDelay=Math.min(sib,6)*0.07+'s';
+      io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
